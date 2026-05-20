@@ -53,7 +53,7 @@ Online Reataurant is a full-stack web application built using the MERN (MongoDB,
 1. Clone the repository:
 
     ```bash
-    git clone https://github.com/2708Himanshu/OnlineRest.git
+    git clone https://github.com/rohangarg-1718/online-food-ordering-mern.git
     ```
 
 2. Navigate to the project directory:
